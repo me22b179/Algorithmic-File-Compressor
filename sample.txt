@@ -1,0 +1,2 @@
+hello hello hello world
+This is an example of Huffman Compression. It reduces file size using frequency-based binary encoding.
